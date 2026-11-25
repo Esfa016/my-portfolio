@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#292e39" />
+    <meta
+      name="description"
+      content="Sammy Abdulrahman is a backend engineer in Addis Ababa. He designs APIs and production services for AI voice products, fintech, and business software."
+    />
+    <meta property="og:title" content="Sammy Abdulrahman | Backend Engineer" />
+    <meta
+      property="og:description"
+      content="Backend engineer specializing in APIs, integrations, AI voice and scheduling systems, and production Node.js services."
+    />
+    <title>Sammy Abdulrahman | Backend Engineer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      (() => {
+        let t = null;
+        try { t = localStorage.getItem("theme"); } catch (e) {}
+        if (t !== "light" && t !== "dark")
+          t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.dataset.theme = t;
+      })();
+    </script>
+  </head>
+  <body>
+    <div class="loader" id="loader" aria-label="Loading portfolio">
+      <canvas id="network" aria-hidden="true"></canvas>
+      <div class="loader-mark">SA<span>.</span></div>
+      <div class="loader-progress"><span id="progress"></span></div>
+      <div class="loader-percent" id="percent">00%</div>
+      <div class="loader-caption">INITIALIZING PORTFOLIO</div>
+    </div>
+
+    <aside class="sidebar">
+      <a class="brand" href="#about" aria-label="Sammy Abdulrahman home"
+        >SA<span>.</span></a
+      >
+      <div class="side-profile">
+        <h1>Sammy<br />Abdulrahman</h1>
+        <p>BACKEND ENGINEER</p>
+        <span class="location">⌖ Addis Ababa, Ethiopia</span>
+      </div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#about"
+          ><span>01</span> About <b>⌂</b></a
+        >
+        <a class="nav-link" href="#experience"
+          ><span>02</span> Experience <b>▤</b></a
+        >
+        <a class="nav-link" href="#skills"><span>03</span> Skills <b>◇</b></a>
+        <a class="nav-link" href="#projects"
+          ><span>04</span> Projects <b>▦</b></a
+        >
+        <a class="nav-link" href="#contact"><span>05</span> Contact <b>↗</b></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <span class="status-dot"></span> OPEN TO SELECT OPPORTUNITIES
+      </div>
+    </aside>
+
+    <main class="workspace">
+      <header class="topbar">
+        <div class="topbar-left">
+          <span class="crumb">PORTFOLIO</span><span class="slash">/</span
+          ><span id="current-section">ABOUT</span>
+        </div>
+        <div class="topbar-actions">
+          <div class="topbar-right">
+            <span class="live-dot"></span> RECENTLY BUILDING
+            <span class="topbar-divider">·</span> BACKEND & AI SYSTEMS
+          </div>
+          <button
+            class="theme-toggle"
+            id="theme-toggle"
+            type="button"
+            aria-label="Switch to dark mode"
+          >
+            <span class="theme-icon" aria-hidden="true">☾</span>
+            <span class="theme-label">DARK</span>
+          </button>
+        </div>
+      </header>
+
+      <div class="dashboard">
+        <section class="panel about-panel" id="about">
+          <div class="section-kicker">01 <span>PERSONAL DETAILS</span></div>
+          <div class="hero-card">
+            <div class="hero-orbit orbit-one"></div>
+            <div class="hero-orbit orbit-two"></div>
+            <div class="hero-content">
+              <span class="eyebrow">HELLO, I'M</span>
+              <h2>Sammy<br /><em>Abdulrahman</em></h2>
+              <p class="hero-role">
+                BACKEND ENGINEER <span>·</span> API ARCHITECTURE
+                <span>·</span> APPLIED AI
+              </p>
+              <p class="hero-intro">
+                I design APIs and backend services, then stay with them through
+                deployment and production support. Recent work is on AI voice
+                and scheduling systems, plus the integrations those products
+                depend on.
+              </p>
+            </div>
+            <div class="hero-footer">
+              <span class="status-dot"></span> AVAILABLE FOR MEANINGFUL
+              COLLABORATION <span class="hero-code">{ build: "reliable" }</span>
+            </div>
+          </div>
+          <div class="bio-layout">
+            <div class="vertical-tabs">
+              <span>PROFILE</span><span>FOCUS</span><span>PRINCIPLES</span>
+            </div>
+            <div class="bio-copy">
+              <div class="mini-label">ABOUT ME</div>
+              <p>
+                I'm a backend engineer based in Addis Ababa, with a little over
+                four years shipping production software for teams in Ethiopia,
+                Nigeria, and the United States. I work on service design, REST
+                APIs, data modeling, and the integrations that connect a product
+                to calendars, CRMs, telephony, and payments.
+              </p>
+              <p>
+                Day to day I build with
+                <strong>Node.js, NestJS, TypeScript, and MongoDB</strong>, and I
+                use PostgreSQL when the data model needs it. The last two years
+                have been on AI products: phone and SMS agents, appointment
+                booking, call handoff, recordings and transcripts, and the
+                background jobs that keep those workflows consistent after the
+                call ends.
+              </p>
+              <p>
+                I take a service from technical design through implementation,
+                deployment, and production debugging. I keep module boundaries
+                explicit, validate input at the edge of the API, and leave
+                enough logging to see why a job or a third-party call failed.
+              </p>
+              <div class="focus-tags">
+                <span>Backend systems</span><span>API design</span
+                ><span>AI integrations</span><span>Cloud & DevOps</span>
+              </div>
+            </div>
+          </div>
+          <div class="quick-facts">
+            <div><strong>5+</strong><span>YEARS IN PRODUCTION</span></div>
+            <div><strong>API</strong><span>BACKEND SPECIALIZATION</span></div>
+            <div><strong>AI</strong><span>PRODUCT INTEGRATIONS</span></div>
+          </div>
+        </section>
+
+        <section class="panel experience-panel" id="experience">
+          <div class="section-kicker">02 <span>RESUME & EXPERIENCE</span></div>
+          <div class="section-heading">
+            <h2>Where I've <em>worked</em></h2>
+            <span class="heading-line"></span>
+          </div>
+          <div class="subheading">PROFESSIONAL EXPERIENCE</div>
+          <article class="timeline-card">
+            <div class="timeline-rail"><span>01</span><i></i></div>
+            <div class="timeline-body">
+              <div class="job-meta">
+                <span>BACKEND ENGINEER</span
+                ><small>REMOTE · UNITED STATES</small>
+              </div>
+              <h3>SEEB AI</h3>
+              <p class="job-period">OCT 2024 — PRESENT</p>
+              <p>
+                Backend for an AI workforce product used by professional
+                services firms. The platform answers and places phone calls,
+                handles SMS and web chat, books appointments, and updates the
+                tools a business already uses. I work across NestJS services,
+                real-time voice, and the integrations around them.
+              </p>
+              <ul>
+                <li>
+                  Designed services for inbound and outbound calling, SMS,
+                  appointment booking and rescheduling, warm transfer to a
+                  person, call recordings, transcripts, and post-call summaries.
+                </li>
+                <li>
+                  Connected Twilio telephony to LiveKit so each call joins a
+                  real-time room an AI agent can enter, and supported the worker
+                  processes that run those agents in production.
+                </li>
+                <li>
+                  Built and maintained Google Calendar, HubSpot, CallRail, and
+                  Slack integrations, including OAuth, webhooks, and the mapping
+                  between a call and the CRM or calendar record it belongs to.
+                </li>
+                <li>
+                  Isolated background workers, made job handling safer when a
+                  task fails or retries, packaged environments with Docker
+                  Compose, and traced production failures across APIs, queues,
+                  and third-party providers.
+                </li>
+              </ul>
+              <div class="stack">
+                <span>NestJS</span><span>TypeScript</span><span>MongoDB</span
+                ><span>LiveKit</span><span>Twilio</span><span>Docker</span>
+              </div>
+            </div>
+          </article>
+          <article class="timeline-card">
+            <div class="timeline-rail"><span>02</span><i></i></div>
+            <div class="timeline-body">
+              <div class="job-meta">
+                <span>BACKEND DEVELOPER</span><small>LAGOS · NIGERIA</small>
+              </div>
+              <h3>Touchcore Africa</h3>
+              <p class="job-period">MAR 2023 — PRESENT</p>
+              <p>
+                Concurrent with SEEB AI. Touchcore builds custom software with
+                clients, from the first version through delivery. I own backend
+                services and APIs on that work, alongside product and frontend
+                teammates.
+              </p>
+              <ul>
+                <li>
+                  Designed REST APIs and the data models behind them, including
+                  validation, business rules, and the service boundaries between
+                  accounts, orders, and integrations.
+                </li>
+                <li>
+                  Shipped backend features for fintech, marketplace, and
+                  operations products, with attention to payment state, order
+                  flow, and records that have to stay correct after a retry.
+                </li>
+                <li>
+                  Worked with frontend developers to shape endpoints around real
+                  screens, then supported those services once they were in use.
+                </li>
+              </ul>
+              <div class="stack">
+                <span>Node.js</span><span>NestJS</span><span>TypeScript</span
+                ><span>MongoDB</span><span>REST</span>
+              </div>
+            </div>
+          </article>
+          <article class="timeline-card">
+            <div class="timeline-rail"><span>03</span><i></i></div>
+            <div class="timeline-body">
+              <div class="job-meta">
+                <span>BACKEND DEVELOPER</span><small>REMOTE · INDIA</small>
+              </div>
+              <h3>Prophecius Technologies</h3>
+              <p class="job-period">AUG 2023 — OCT 2023</p>
+              <p>
+                Short contract with a web and mobile delivery studio serving
+                clients across several countries. Focused on backend features
+                for applications already in build.
+              </p>
+              <ul>
+                <li>
+                  Implemented API endpoints, data access, and service logic for
+                  client web and mobile products.
+                </li>
+                <li>
+                  Worked in a Node.js and MongoDB codebase with a distributed
+                  team, fitting changes into an existing delivery schedule.
+                </li>
+              </ul>
+              <div class="stack">
+                <span>Node.js</span><span>MongoDB</span><span>REST APIs</span>
+              </div>
+            </div>
+          </article>
+          <article class="timeline-card">
+            <div class="timeline-rail"><span>04</span><i></i></div>
+            <div class="timeline-body">
+              <div class="job-meta">
+                <span>BACKEND ENGINEER</span
+                ><small>ADDIS ABABA · ETHIOPIA</small>
+              </div>
+              <h3>DAN Energy R&amp;D</h3>
+              <p class="job-period">MAY 2022 — JUL 2023</p>
+              <p>
+                Backend engineering inside an R&amp;D company that adapts
+                software for the local market, across labs that include fintech,
+                education, and applied technology. I led backend delivery on the
+                services I owned.
+              </p>
+              <ul>
+                <li>
+                  Built APIs and backend services from schema and business logic
+                  through to a version the team could deploy.
+                </li>
+                <li>
+                  Broke features into clear service boundaries, coordinated the
+                  backend implementation, and kept interfaces stable for the
+                  people consuming them.
+                </li>
+                <li>
+                  Supported shipped software: traced defects, fixed production
+                  issues, and adjusted endpoints as product requirements
+                  changed.
+                </li>
+              </ul>
+              <div class="stack">
+                <span>Node.js</span><span>JavaScript</span><span>APIs</span
+                ><span>MongoDB</span>
+              </div>
+            </div>
+          </article>
+          <article class="timeline-card">
+            <div class="timeline-rail"><span>05</span><i></i></div>
+            <div class="timeline-body">
+              <div class="job-meta">
+                <span>SOFTWARE DEVELOPER</span
+                ><small>ADDIS ABABA · ETHIOPIA</small>
+              </div>
+              <h3>Yasmin Jemal Construction</h3>
+              <p>
+                Earlier software work for a construction company. Built and
+                supported the business application the office used to run
+                project work, rather than a public consumer product.
+              </p>
+              <ul>
+                <li>
+                  Turned day-to-day office processes into application features
+                  staff could use for operational records and project workflows.
+                </li>
+                <li>
+                  Maintained those capabilities as the way the office worked
+                  changed, and fixed issues in the flows people relied on.
+                </li>
+              </ul>
+            </div>
+          </article>
+          <div class="subheading education-heading">EDUCATION</div>
+          <div class="education-card">
+            <div class="edu-icon">⌘</div>
+            <div>
+              <h3>B.Sc. Computer Science</h3>
+              <p>
+                HiLCoE School of Computer Science and Technology, Addis Ababa.
+                Degree work in programming, software construction, and core
+                computer science, with hands-on projects in C# and Java before
+                moving into Node.js in industry.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel skills-panel" id="skills">
+          <div class="section-kicker">03 <span>TECHNICAL TOOLKIT</span></div>
+          <div class="section-heading">
+            <h2>Skills & <em>expertise</em></h2>
+            <span class="heading-line"></span>
+          </div>
+          <div class="skill-group">
+            <div class="subheading">BACKEND ENGINEERING</div>
+            <p>
+              I design the service behind a feature: module layout, request
+              validation, business rules, auth, and the integration layer that
+              talks to another system. Most of that work is NestJS on Node.js,
+              with Express where a smaller service is the right shape.
+            </p>
+            <div class="skill-meter">
+              <div>
+                <b>CORE STACK</b
+                ><span>Node.js · NestJS · TypeScript · JavaScript</span>
+              </div>
+              <strong>01</strong>
+            </div>
+            <div class="chips">
+              <span>REST APIs</span><span>Express</span
+              ><span>Class Validator</span><span>Microservices</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <div class="subheading">DATABASES & DATA</div>
+            <p>
+              I model the records a product actually keeps — calls, bookings,
+              orders, accounts — and write the queries and constraints that keep
+              them consistent. MongoDB and Mongoose are the daily tools;
+              PostgreSQL and Prisma when the schema is relational.
+            </p>
+            <div class="skill-meter">
+              <div>
+                <b>DATA LAYER</b
+                ><span>MongoDB · Mongoose · PostgreSQL · Prisma</span>
+              </div>
+              <strong>02</strong>
+            </div>
+            <div class="chips">
+              <span>Schema design</span><span>Aggregation</span
+              ><span>Redis</span><span>SQL</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <div class="subheading">AI, VOICE & REAL-TIME</div>
+            <p>
+              I wire language models into products that have to place a call,
+              book a time, or hand the conversation to a person. That means tool
+              calling, LiveKit rooms, Twilio voice and SMS, webhooks, and OAuth
+              into the calendar or CRM the business already trusts.
+            </p>
+            <div class="skill-meter">
+              <div>
+                <b>INTEGRATIONS</b
+                ><span>LiveKit · Twilio · WebRTC · LLM tool calling</span>
+              </div>
+              <strong>03</strong>
+            </div>
+            <div class="chips">
+              <span>Voice agents</span><span>Scheduling</span
+              ><span>Webhooks</span><span>OAuth</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <div class="subheading">CLOUD & DELIVERY</div>
+            <p>
+              I package services with Docker, run background work on Redis and
+              BullMQ, and keep workers from stepping on each other. In
+              production I use logs, process managers, and a reproducible
+              environment to find the failing request instead of guessing.
+            </p>
+            <div class="skill-meter">
+              <div>
+                <b>OPERATIONS</b><span>Docker · Linux · PM2 · Git</span>
+              </div>
+              <strong>04</strong>
+            </div>
+            <div class="chips">
+              <span>Redis / BullMQ</span><span>CI/CD</span><span>Logging</span
+              ><span>Debugging</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <div class="subheading">ALSO USED IN DELIVERY</div>
+            <p>
+              Earlier product work and academic projects were in C#, ASP.NET,
+              and Java. I still read and ship UI when a backend change needs a
+              screen, using React and Next.js alongside the API.
+            </p>
+            <div class="chips">
+              <span>C#</span><span>ASP.NET</span><span>Java</span
+              ><span>React</span><span>Next.js</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel projects-panel" id="projects">
+          <div class="section-kicker">04 <span>SELECTED WORK</span></div>
+          <div class="section-heading">
+            <h2>Things I've <em>built</em></h2>
+            <span class="heading-line"></span>
+          </div>
+          <p class="section-intro">
+            Products I have contributed to. Descriptions cover the part of the
+            system I worked on, not the whole company.
+          </p>
+          <div class="project-grid">
+            <article class="project-card featured">
+              <div class="project-top">
+                <span>01 / AI COMMUNICATION</span
+                ><span class="project-symbol">◉</span>
+              </div>
+              <h3>SEEB AI</h3>
+              <p>
+                AI agents that answer calls, texts, and web chat, book on a real
+                calendar, and hand the conversation to a person when one is
+                needed. I built the NestJS services behind calling, scheduling,
+                recordings, transcripts, summaries, and the LiveKit–Twilio
+                bridge those agents run on.
+              </p>
+              <div class="stack">
+                <span>NestJS</span><span>LiveKit</span><span>Twilio</span
+                ><span>Google Calendar</span><span>HubSpot</span>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-top">
+                <span>02 / FINTECH</span><span class="project-symbol">↗</span>
+              </div>
+              <h3>Odiopay</h3>
+              <p>
+                A buy-now-pay-later product: shoppers split a purchase into
+                instalments, and merchants are paid up front. I contributed
+                backend services for those payment workflows — credit and
+                repayment state, merchant-facing APIs, and the integrations that
+                connect checkout to the rest of the platform.
+              </p>
+              <div class="stack">
+                <span>Backend APIs</span><span>Payments</span
+                ><span>Integrations</span>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-top">
+                <span>03 / MARKETPLACE</span
+                ><span class="project-symbol">▧</span>
+              </div>
+              <h3>BTM Marketplace</h3>
+              <p>
+                Marketplace backend for listings, accounts, and the transactions
+                buyers and sellers depend on. I worked on the Node.js services
+                and MongoDB models that keep catalog and order state consistent
+                as the product grew.
+              </p>
+              <div class="stack">
+                <span>Node.js</span><span>MongoDB</span><span>REST</span>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-top">
+                <span>04 / BUSINESS SOFTWARE</span
+                ><span class="project-symbol">▦</span>
+              </div>
+              <h3>Nobi</h3>
+              <p>
+                Business application work: backend services for the records,
+                accounts, and workflows an operations team uses every day, with
+                APIs shaped around the screens in front of them.
+              </p>
+              <div class="stack">
+                <span>Node.js</span><span>REST APIs</span>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-top">
+                <span>05 / MEAL SERVICE</span
+                ><span class="project-symbol">▤</span>
+              </div>
+              <h3>MealTicket</h3>
+              <p>
+                Meal-service product. I contributed the backend that tracks what
+                can be ordered, who ordered it, and the service state between
+                the kitchen and the person waiting on the meal.
+              </p>
+              <div class="stack">
+                <span>Backend APIs</span><span>MongoDB</span>
+              </div>
+            </article>
+            <article class="project-card">
+              <div class="project-top">
+                <span>06 / PRODUCT EXPERIENCE</span>
+                ><span class="project-symbol">◇</span>
+              </div>
+              <h3>Intraverse</h3>
+              <p>
+                A travel management platform for booking and managing flights,
+                hotels, tours, and travel services. Developed backend
+                microservices powering key platform capabilities, including
+                Engage, Miles Point, and notification services for email,
+                WhatsApp, and SMS.
+              </p>
+              <div class="stack">
+                <span>Node.js</span><span>Product APIs</span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel contact-panel" id="contact">
+          <div class="section-kicker">05 <span>LET'S CONNECT</span></div>
+          <div class="contact-content">
+            <div>
+              <div class="section-heading">
+                <h2>Have a good problem? <em>Let's solve it.</em></h2>
+              </div>
+              <p>
+                I'm interested in thoughtful engineering challenges,
+                backend-heavy products, and teams that care about building
+                software properly.
+              </p>
+            </div>
+            <div class="chatbot" id="chatbot">
+              <div class="chat-head">
+                <span class="status-dot"></span> ASK OR LEAVE A MESSAGE
+                <span class="chat-head-tag">BOT</span>
+              </div>
+              <div
+                class="chat-log"
+                id="chat-log"
+                role="log"
+                aria-live="polite"
+              ></div>
+              <div class="chat-suggestions" id="chat-suggestions"></div>
+              <form class="chat-form" id="chat-form" autocomplete="off">
+                <label class="sr-only" for="chat-input">Your question</label>
+                <input
+                  id="chat-input"
+                  type="text"
+                  maxlength="200"
+                  placeholder="Ask about experience, skills, availability…"
+                />
+                <button type="submit" aria-label="Send">↗</button>
+              </form>
+              <p class="chat-note">Conversations are shared with Sammy.</p>
+            </div>
+          </div>
+          <div class="contact-foot">
+            <span>ADDIS ABABA, ETHIOPIA</span
+            ><span
+              >BUILT WITH INTENTION · © <span id="year"></span> SAMMY
+              ABDULRAHMAN</span
+            >
+          </div>
+        </section>
+      </div>
+    </main>
+    <script src="script.js"></script>
+    <script src="chatbot.js"></script>
+  </body>
+</html>
