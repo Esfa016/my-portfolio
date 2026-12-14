@@ -19,23 +19,23 @@
     { keys: ['recruit', 'hire', 'hiring', 'contact', 'email', 'reach', 'touch', 'message', 'talk', 'interview', 'position', 'vacancy'],
       start: true },
     { keys: ['hi', 'hello', 'hey', 'salam', 'selam'],
-      reply: "Hi! Ask me about Sammy's experience, stack, or availability. If you're a recruiter, tap \"I'm a recruiter\" and I'll pass your details on." },
+      reply: "Hello! Feel free to ask about Sammy's experience, technical skills, or availability. If you're a recruiter, select \"I'm a recruiter\" and I'll forward your details." },
     { keys: ['available', 'availability', 'open to', 'opportunit', 'freelance', 'remote', 'notice'],
-      reply: 'Sammy is open to select opportunities, especially backend-heavy products and teams that care about building software properly. He works remotely with teams in the US, Nigeria, and Ethiopia.' },
+      reply: 'Sammy is open to new backend engineering roles and collaborations. He has extensive experience working remotely with international teams in the United States, India, and Nigeria.' },
     { keys: ['ai', 'voice', 'llm', 'livekit', 'twilio', 'agent', 'call'],
-      reply: 'At SEEB AI, Sammy builds the services behind AI phone and SMS agents: inbound and outbound calling, appointment booking, warm transfer, recordings, transcripts, and the Twilio-to-LiveKit bridge the agents run on.' },
+      reply: 'At SEEB AI, Sammy built core backend services for an AI communication platform, including voice and SMS automation, scheduling, live agent handoff, transcription, and the real-time Twilio–LiveKit infrastructure.' },
     { keys: ['experience', 'work', 'worked', 'career', 'years', 'company', 'companies', 'seeb', 'touchcore'],
-      reply: 'Four-plus years in production. Currently Backend Engineer at SEEB AI (AI voice and scheduling, since Oct 2024) and Backend Developer at Touchcore Africa (since Mar 2023). Earlier: Prophecius Technologies, DAN Energy R&D, and Yasmin Jemal Construction.' },
+      reply: 'Sammy has more than five years of production experience, including Backend Engineer at SEEB AI (from Oct 2024) and Backend Developer at Touchcore Africa (from Mar 2023). Earlier roles include Prophecius Technologies, DAN Energy R&D, and Yasmin Jemal Construction.' },
     { keys: ['skill', 'stack', 'tech', 'node', 'nest', 'typescript', 'mongo', 'postgres', 'language', 'tools'],
-      reply: 'Core stack: Node.js, NestJS, TypeScript, MongoDB, and PostgreSQL with Prisma. Also Redis/BullMQ, Docker, LiveKit, Twilio, and OAuth/webhook integrations. React and Next.js when a backend change needs a screen.' },
+      reply: 'Core stack: Node.js, NestJS, TypeScript, MongoDB, and PostgreSQL with Prisma. Also experienced with Redis/BullMQ, Docker, LiveKit, Twilio, OAuth and webhook integrations, plus React and Next.js for full-stack work.' },
     { keys: ['project', 'built', 'portfolio', 'odiopay', 'marketplace', 'intraverse', 'nobi', 'mealticket'],
-      reply: 'Selected work: SEEB AI (AI communication), Odiopay (buy-now-pay-later), BTM Marketplace, Nobi (business software), MealTicket (meal service), and Intraverse (travel platform microservices). The Projects section above has details.' },
+      reply: 'Selected projects include SEEB AI (AI communication), Odiopay (buy-now-pay-later), BTM Marketplace (e-commerce), Nobi (business operations), MealTicket (food service), and Intraverse (travel technology). See the Projects section for details.' },
     { keys: ['education', 'degree', 'study', 'university', 'school', 'hilcoe'],
       reply: 'B.Sc. in Computer Science from HiLCoE School of Computer Science and Technology, Addis Ababa.' },
     { keys: ['where', 'location', 'based', 'addis', 'ethiopia', 'timezone'],
       reply: 'Sammy is based in Addis Ababa, Ethiopia (EAT, UTC+3) and works remotely with international teams.' },
     { keys: ['thank', 'thanks', 'great', 'cool', 'awesome'],
-      reply: 'Happy to help! Anything else? You can also leave a message for Sammy directly.' },
+      reply: "You're welcome. Is there anything else I can help with? You can also leave a message for Sammy directly." },
   ];
 
   const DEFAULT_SUGGESTIONS = ["I'm a recruiter", 'Leave a message', 'Experience', 'Tech stack', 'Availability'];
@@ -143,34 +143,34 @@
     lead.kind = kind;
     flow = 'name';
     await botSay(kind === 'recruiter'
-      ? "Great, I'll pass your details straight to Sammy. What's your name?"
-      : "Sure, I'll make sure Sammy gets it. What's your name?");
+      ? "Thank you for reaching out. I'll forward your details to Sammy. May I have your name?"
+      : "Certainly, I'll make sure Sammy receives your message. May I have your name?");
   }
 
   async function continueFlow(text) {
     if (/^(cancel|stop|nevermind|never mind)$/i.test(text)) {
       flow = null;
-      return botSay('No problem. Ask me anything else.');
+      return botSay('No problem. Feel free to ask anything else.');
     }
     if (flow === 'name') {
       lead.name = text.slice(0, 80);
       flow = 'email';
-      return botSay(`Thanks, ${lead.name.split(' ')[0]}. What email should Sammy reply to?`);
+      return botSay(`Thanks, ${lead.name.split(' ')[0]}. What email address should Sammy use to reply?`);
     }
     if (flow === 'email') {
-      if (!EMAIL_RE.test(text)) return botSay("That doesn't look like an email address. Could you check it?");
+      if (!EMAIL_RE.test(text)) return botSay("That doesn't appear to be a valid email address. Could you please check it?");
       lead.email = text;
       flow = 'company';
       return botSay(lead.kind === 'recruiter'
-        ? 'Which company or client are you hiring for?'
-        : 'Company or project, if any?', ['Skip', 'Cancel']);
+        ? 'Which company are you hiring for?'
+        : 'Which company or project are you with? (optional)', ['Skip', 'Cancel']);
     }
     if (flow === 'company') {
       if (!/^skip$/i.test(text)) lead.company = text.slice(0, 120);
       flow = 'message';
       return botSay(lead.kind === 'recruiter'
-        ? 'Briefly, what role is it and what would you like to discuss?'
-        : 'What would you like to tell or ask Sammy?');
+        ? 'Please briefly describe the role and what you would like to discuss.'
+        : 'What message would you like to leave for Sammy?');
     }
     if (flow === 'message') {
       lead.message = text;
@@ -178,8 +178,8 @@
       setSuggestions([]);
       const ok = await sendLead();
       return botSay(ok
-        ? `Sent! Sammy will get back to you at ${lead.email}. Anything else you'd like to know in the meantime?`
-        : "Sorry, I couldn't send that right now. Please try again in a moment.",
+        ? `Thank you, your message has been sent. Sammy will reply to ${lead.email} as soon as possible. Is there anything else you would like to know?`
+        : "Sorry, your message could not be sent. Please try again shortly.",
         ok ? ['Experience', 'Tech stack', 'Availability'] : ['Leave a message']);
     }
   }
@@ -211,7 +211,7 @@
     if (intent?.start) return startFlow(/recruit|hir|interview|position|vacancy/i.test(text) ? 'recruiter' : 'message');
     if (intent) return botSay(intent.reply);
     return botSay(
-      "Good question. I don't have the answer, but Sammy will see this conversation. Leave your email if you'd like a reply.",
+      "I don't have an answer to that, but Sammy can follow up personally. Leave your email if you'd like a reply.",
       ['Leave a message', "I'm a recruiter"]
     );
   }
@@ -223,6 +223,6 @@
     handle(value, true);
   });
 
-  append('bot', "Hi, I'm Sammy's portfolio assistant. Ask me about his work, or leave a message and he'll get back to you.");
+  append('bot', "Hello, I'm Sammy's portfolio assistant. Ask about his experience and skills, or leave a message and he'll get back to you.");
   setSuggestions(DEFAULT_SUGGESTIONS);
 })();
