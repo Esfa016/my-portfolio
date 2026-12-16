@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#292e39" />
+    <meta name="theme-color" content="#0b0f17" />
     <meta
       name="description"
       content="Sammy Abdulrahman is a backend and AI engineer based in Addis Ababa, Ethiopia, building production APIs, real-time voice AI agents, and LLM integrations."
@@ -40,671 +40,499 @@
       <div class="loader-caption">LOADING PORTFOLIO</div>
     </div>
 
-    <aside class="sidebar">
-      <a class="brand" href="#about" aria-label="Sammy Abdulrahman home"
-        >SA<span>.</span></a
-      >
-      <div class="side-profile">
-        <h1>Sammy<br />Abdulrahman</h1>
-        <p>BACKEND & AI ENGINEER</p>
-        <span class="location">⌖ Addis Ababa, Ethiopia</span>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="Sammy Abdulrahman, back to top">SA<span>.</span></a>
+        <nav class="nav" aria-label="Main navigation">
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#experience">Experience</a>
+          <a class="nav-link" href="#skills">Skills</a>
+          <a class="nav-link" href="#projects">Projects</a>
+          <a class="nav-link" href="#contact">Contact</a>
+        </nav>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode">
+          <span class="theme-icon" aria-hidden="true">☾</span>
+          <span class="theme-label">DARK</span>
+        </button>
       </div>
-      <nav class="side-nav" aria-label="Main navigation">
-        <a class="nav-link active" href="#about"
-          ><span>01</span> About <b>⌂</b></a
-        >
-        <a class="nav-link" href="#experience"
-          ><span>02</span> Experience <b>▤</b></a
-        >
-        <a class="nav-link" href="#skills"><span>03</span> Skills <b>◇</b></a>
-        <a class="nav-link" href="#projects"
-          ><span>04</span> Projects <b>▦</b></a
-        >
-        <a class="nav-link" href="#contact"><span>05</span> Contact <b>↗</b></a>
-      </nav>
-      <div class="sidebar-bottom">
-        <span class="status-dot"></span> OPEN TO NEW OPPORTUNITIES
-      </div>
-    </aside>
+    </header>
 
-    <main class="workspace">
-      <header class="topbar">
-        <div class="topbar-left">
-          <span class="crumb">PORTFOLIO</span><span class="slash">/</span
-          ><span id="current-section">ABOUT</span>
-        </div>
-        <div class="topbar-actions">
-          <div class="topbar-right">
-            <span class="live-dot"></span> FOCUSED ON
-            <span class="topbar-divider">·</span> BACKEND & AI SYSTEMS
+    <main id="top">
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="pill"><span class="status-dot"></span> Open to new opportunities</span>
+            <p class="hero-name">Sammy Abdulrahman</p>
+            <h1>
+              I build <span class="grad">AI agents</span> that work in
+              production.
+            </h1>
+            <p class="hero-role">AI Integration Engineer <i>·</i> Backend Developer <i>·</i> Addis Ababa, Ethiopia</p>
+            <p class="hero-intro">
+              Real-time voice agents, LLM tool calling, and the reliable
+              backend systems that connect AI to the tools businesses already
+              use.
+            </p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="#projects">View my work</a>
+              <a class="btn btn-ghost" href="#contact">Get in touch ↗</a>
+            </div>
+            <dl class="stats">
+              <div><dt>5+</dt><dd>Years in production</dd></div>
+              <div><dt>3</dt><dd>Countries, remote teams</dd></div>
+              <div><dt>7</dt><dd>Featured products</dd></div>
+            </dl>
           </div>
-          <button
-            class="theme-toggle"
-            id="theme-toggle"
-            type="button"
-            aria-label="Switch to dark mode"
-          >
-            <span class="theme-icon" aria-hidden="true">☾</span>
-            <span class="theme-label">DARK</span>
-          </button>
-        </div>
-      </header>
 
-      <div class="dashboard">
-        <section class="panel about-panel" id="about">
-          <div class="section-kicker">01 <span>PERSONAL DETAILS</span></div>
-          <div class="hero-card">
-            <div class="hero-orbit orbit-one"></div>
-            <div class="hero-orbit orbit-two"></div>
-            <div class="hero-content">
-              <span class="eyebrow">HELLO, I'M</span>
-              <h2>Sammy<br /><em>Abdulrahman</em></h2>
-              <p class="hero-role">
-                BACKEND ENGINEER <span>·</span> AI ENGINEER
-                <span>·</span> AI INTEGRATIONS
-              </p>
-              <p class="hero-intro">
-                I build the backend systems that put AI into production, from
-                API architecture and data modeling to real-time voice agents,
-                LLM tool calling, and the integrations that connect AI to the
-                business tools people rely on.
-              </p>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="terminal">
+              <div class="terminal-bar"><i></i><i></i><i></i><span>voice-agent.ts</span></div>
+              <pre><code><span class="c">// inbound call → AI agent → real action</span>
+<span class="k">const</span> agent = <span class="f">createVoiceAgent</span>({
+  stt: <span class="s">"deepgram"</span>,
+  llm: <span class="s">"tool-calling"</span>,
+  tts: <span class="s">"cartesia"</span>,
+  tools: [
+    checkAvailability,
+    bookAppointment,
+    warmTransfer,
+  ],
+});
+
+<span class="k">await</span> agent.<span class="f">answer</span>(call);
+<span class="ok">✓ appointment booked · summary sent</span></code></pre>
             </div>
-            <div class="hero-footer">
-              <span class="status-dot"></span> AVAILABLE FOR NEW
-              ROLES & COLLABORATIONS <span class="hero-code">{ ai: "in production" }</span>
-            </div>
+            <div class="float-chip chip-a">LangChain</div>
+            <div class="float-chip chip-b">LiveKit</div>
+            <div class="float-chip chip-c">NestJS</div>
           </div>
-          <div class="bio-layout">
-            <div class="vertical-tabs">
-              <span>PROFILE</span><span>FOCUS</span><span>PRINCIPLES</span>
-            </div>
-            <div class="bio-copy">
-              <div class="mini-label">ABOUT ME</div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-head">
+            <span class="kicker">01 · About</span>
+            <h2>AI that ships, on backends that <em>hold up.</em></h2>
+          </div>
+          <div class="about-grid">
+            <div class="about-lead">
               <p>
                 I'm an AI integration engineer and backend developer based in
                 Addis Ababa, Ethiopia, with more than five years of experience
                 delivering production software, including remote work with
-                teams in the United States, India, and Nigeria. I take AI out of
-                the demo and into systems that businesses and their customers
-                rely on every day.
+                teams in the United States, India, and Nigeria.
               </p>
               <p>
-                <strong>As an AI integration engineer</strong>, I build
-                conversational and agentic systems: real-time voice agents
-                that hold natural phone conversations, LLM agents that use tools
-                to take real actions, and retrieval pipelines that ground their
-                answers in a business's own data. I connect models to
-                telephony, calendars, CRMs, and messaging platforms, design
-                prompts, tool contracts, and structured outputs, and test
-                agents for accuracy and safety before and after they ship.
+                I take AI out of the demo and into systems that businesses and
+                their customers rely on every day.
               </p>
-              <p>
-                <strong>As a backend developer</strong>, I design and build the
-                services underneath: APIs, multi-tenant SaaS platforms,
-                event-driven microservices, payments and billing, and
-                third-party integrations, primarily with NestJS, Node.js, and
-                TypeScript. I own systems end to end, from technical design
-                through deployment and production support, with a focus on
-                clear architecture, reliability, and observability.
-              </p>
-              <div class="focus-tags">
-                <span>AI integration</span><span>LLM agents</span
-                ><span>Voice AI</span><span>RAG</span
-                ><span>Backend development</span><span>API design</span>
+              <div class="tags">
+                <span>AI integration</span><span>LLM agents</span><span>Voice AI</span
+                ><span>RAG</span><span>Backend development</span><span>API design</span>
               </div>
             </div>
+            <div class="role-cards">
+              <article class="role-card ai">
+                <div class="role-icon">◉</div>
+                <h3>AI Integration Engineer</h3>
+                <p>
+                  I build conversational and agentic systems: real-time voice
+                  agents that hold natural phone conversations, LLM agents that
+                  use tools to take real actions, and retrieval pipelines that
+                  ground answers in a business's own data. I connect models to
+                  telephony, calendars, CRMs, and messaging, design prompts,
+                  tool contracts, and structured outputs, and test agents for
+                  accuracy and safety before and after they ship.
+                </p>
+              </article>
+              <article class="role-card">
+                <div class="role-icon">⌘</div>
+                <h3>Backend Developer</h3>
+                <p>
+                  I design and build the services underneath: APIs, multi-tenant
+                  SaaS platforms, event-driven microservices, payments and
+                  billing, and third-party integrations, primarily with NestJS,
+                  Node.js, and TypeScript. I own systems end to end, from
+                  technical design through deployment and production support.
+                </p>
+              </article>
+            </div>
           </div>
-          <div class="quick-facts">
-            <div><strong>5+</strong><span>YEARS IN PRODUCTION</span></div>
-            <div><strong>3</strong><span>COUNTRIES, REMOTE TEAMS</span></div>
-            <div><strong>AI</strong><span>VOICE & LLM INTEGRATIONS</span></div>
-          </div>
-        </section>
+        </div>
+      </section>
 
-        <section class="panel experience-panel" id="experience">
-          <div class="section-kicker">02 <span>RESUME & EXPERIENCE</span></div>
-          <div class="section-heading">
-            <h2>Where I've <em>worked</em></h2>
-            <span class="heading-line"></span>
+      <!-- EXPERIENCE -->
+      <section class="section alt" id="experience">
+        <div class="container">
+          <div class="section-head">
+            <span class="kicker">02 · Experience</span>
+            <h2>Where I've <em>worked.</em></h2>
           </div>
-          <div class="subheading">PROFESSIONAL EXPERIENCE</div>
-          <article class="timeline-card">
-            <div class="timeline-rail"><span>01</span><i></i></div>
-            <div class="timeline-body">
-              <div class="job-meta">
-                <span>BACKEND & AI ENGINEER</span
-                ><small>REMOTE · UNITED STATES</small>
+
+          <div class="timeline">
+            <article class="job featured">
+              <div class="job-head">
+                <div>
+                  <h3>SEEB AI</h3>
+                  <p class="job-role">Backend &amp; AI Engineer</p>
+                </div>
+                <div class="job-when"><span>Oct 2024</span><small>Remote · United States</small></div>
               </div>
-              <h3>SEEB AI</h3>
-              <p class="job-period">OCT 2024</p>
-              <p>
+              <p class="job-summary">
                 Backend and AI engineering for an AI workforce platform that
                 answers and places phone calls, handles SMS and web chat, and
                 books appointments for professional services firms such as law
                 and insurance practices. One of the core engineers on the
                 platform since its first commits.
               </p>
-              <ul>
-                <li>
-                  Built the voice AI layer across multiple real-time providers,
-                  including Ultravox, Hume AI, and self-hosted LiveKit agents,
-                  with configurable voices (Cartesia, Hume), Deepgram
-                  transcription, voice activity detection, and noise
-                  cancellation.
-                </li>
-                <li>
-                  Designed the LLM tool-calling layer agents use to act during a
-                  call: checking availability, booking and cancelling
-                  appointments, off-hours handling, call forwarding, warm
-                  transfer, Slack notifications, and legal CRM lookups (MyCase,
-                  AgencyZoom).
-                </li>
-                <li>
-                  Engineered the telephony stack on Twilio: inbound and outbound
-                  calling, media streaming, SIP, conference-based warm transfer
-                  with decline handling, call forwarding, call blocking, and
-                  call recordings.
-                </li>
-                <li>
-                  Built prompt and context management for agents, including a
-                  general prompt, knowledge-base injection, timezone-aware call
-                  context, and post-call transcripts and summaries delivered by
-                  email, SMS, and Slack.
-                </li>
-                <li>
-                  Delivered scheduling integrations with Google Calendar,
-                  Microsoft Outlook, and Calendly via OAuth, plus Stripe
-                  subscriptions, wallet-based usage billing, and per-minute call
-                  cost reporting.
-                </li>
-                <li>
-                  Hardened the platform with role and sub-account permissions,
-                  origin guards, rate limiting, BullMQ job processing,
-                  Docker Compose deployments for LiveKit workers, and Swagger API
-                  documentation.
-                </li>
-              </ul>
-              <div class="stack">
-                <span>NestJS</span><span>TypeScript</span><span>MongoDB</span
-                ><span>Ultravox</span><span>Hume AI</span><span>LiveKit</span
-                ><span>Twilio</span><span>Deepgram</span><span>Cartesia</span
-                ><span>BullMQ</span><span>Docker</span>
+              <div class="highlights">
+                <div>
+                  <h4>Voice AI layer</h4>
+                  <p>Agents across Ultravox, Hume AI, and self-hosted LiveKit, with Cartesia and Hume voices, Deepgram transcription, voice activity detection, and noise cancellation.</p>
+                </div>
+                <div>
+                  <h4>LLM tool calling</h4>
+                  <p>Tools agents use mid-call: availability, booking and cancelling, off-hours handling, call forwarding, warm transfer, Slack alerts, and MyCase and AgencyZoom lookups.</p>
+                </div>
+                <div>
+                  <h4>Telephony</h4>
+                  <p>Twilio inbound and outbound calls, media streaming, SIP, conference-based warm transfer with decline handling, forwarding, call blocking, and recordings.</p>
+                </div>
+                <div>
+                  <h4>Prompts &amp; context</h4>
+                  <p>General prompts, knowledge-base injection, timezone-aware call context, and post-call transcripts and summaries by email, SMS, and Slack.</p>
+                </div>
+                <div>
+                  <h4>Integrations &amp; billing</h4>
+                  <p>Google Calendar, Microsoft Outlook, and Calendly via OAuth, plus Stripe subscriptions, wallet-based usage billing, and per-minute cost reporting.</p>
+                </div>
+                <div>
+                  <h4>Platform</h4>
+                  <p>Role and sub-account permissions, origin guards, rate limiting, BullMQ jobs, Docker Compose for LiveKit workers, and Swagger documentation.</p>
+                </div>
               </div>
-            </div>
-          </article>
-          <article class="timeline-card">
-            <div class="timeline-rail"><span>02</span><i></i></div>
-            <div class="timeline-body">
-              <div class="job-meta">
-                <span>BACKEND DEVELOPER</span><small>REMOTE · NIGERIA</small>
+              <div class="tags small">
+                <span>NestJS</span><span>TypeScript</span><span>MongoDB</span><span>Ultravox</span
+                ><span>Hume AI</span><span>LiveKit</span><span>Twilio</span><span>Deepgram</span
+                ><span>Cartesia</span><span>BullMQ</span><span>Docker</span>
               </div>
-              <h3>Touchcore Africa</h3>
-              <p class="job-period">MAR 2023 </p>
-              <p>
-                Touchcore is a software development company delivering custom
-                products for clients from concept to launch. I was responsible
-                for backend services and APIs, working closely with product and
-                frontend teams.
+            </article>
+
+            <article class="job">
+              <div class="job-head">
+                <div>
+                  <h3>Touchcore Africa</h3>
+                  <p class="job-role">Backend Developer</p>
+                </div>
+                <div class="job-when"><span>Mar 2023</span><small>Remote · Nigeria</small></div>
+              </div>
+              <p class="job-summary">
+                Software development company delivering custom products from
+                concept to launch. Responsible for backend services and APIs for
+                fintech, e-commerce, and operations platforms, with a focus on
+                transactional integrity, data consistency, and client-friendly
+                API design.
               </p>
-              <ul>
-                <li>
-                  Designed RESTful APIs and underlying data models, including
-                  validation, business logic, and clear service boundaries.
-                </li>
-                <li>
-                  Delivered backend features for fintech, e-commerce, and
-                  operations platforms, with a focus on transactional integrity
-                  and data consistency.
-                </li>
-                <li>
-                  Collaborated with frontend engineers to design efficient,
-                  client-friendly APIs, and provided ongoing production support.
-                </li>
-              </ul>
-              <div class="stack">
-                <span>Node.js</span><span>NestJS</span><span>TypeScript</span
-                ><span>MongoDB</span><span>REST</span>
+              <div class="tags small">
+                <span>Node.js</span><span>NestJS</span><span>TypeScript</span><span>MongoDB</span><span>REST</span>
               </div>
-            </div>
-          </article>
-          <article class="timeline-card">
-            <div class="timeline-rail"><span>03</span><i></i></div>
-            <div class="timeline-body">
-              <div class="job-meta">
-                <span>BACKEND DEVELOPER</span><small>REMOTE · INDIA</small>
+            </article>
+
+            <article class="job">
+              <div class="job-head">
+                <div>
+                  <h3>Prophecius Technologies</h3>
+                  <p class="job-role">Backend Developer · Contract</p>
+                </div>
+                <div class="job-when"><span>Aug 2023 – Oct 2023</span><small>Remote · India</small></div>
               </div>
-              <h3>Prophecius Technologies</h3>
-              <p class="job-period">AUG 2023 — OCT 2023</p>
-              <p>
-                Contract engagement with an international web and mobile
-                development firm, delivering backend features for client
-                applications.
+              <p class="job-summary">
+                Delivered API endpoints, data access layers, and business logic
+                for web and mobile client products with a distributed team.
               </p>
-              <ul>
-                <li>
-                  Implemented API endpoints, data access layers, and business
-                  logic for web and mobile products.
-                </li>
-                <li>
-                  Collaborated with a distributed team to deliver features on
-                  schedule within an established Node.js and MongoDB codebase.
-                </li>
-              </ul>
-              <div class="stack">
+              <div class="tags small">
                 <span>Node.js</span><span>MongoDB</span><span>REST APIs</span>
               </div>
-            </div>
-          </article>
-          <article class="timeline-card">
-            <div class="timeline-rail"><span>04</span><i></i></div>
-            <div class="timeline-body">
-              <div class="job-meta">
-                <span>BACKEND ENGINEER</span
-                ><small>ADDIS ABABA · ETHIOPIA</small>
+            </article>
+
+            <article class="job">
+              <div class="job-head">
+                <div>
+                  <h3>DAN Energy R&amp;D</h3>
+                  <p class="job-role">Backend Engineer</p>
+                </div>
+                <div class="job-when"><span>May 2022 – Jul 2023</span><small>Addis Ababa · Ethiopia</small></div>
               </div>
-              <h3>DAN Energy R&amp;D</h3>
-              <p class="job-period">MAY 2022 — JUL 2023</p>
-              <p>
-                Backend engineering at a research and development company
-                building technology solutions for the local market across
-                fintech, education, and applied technology.
+              <p class="job-summary">
+                Built APIs and backend services end to end for fintech,
+                education, and applied technology products, leading backend
+                implementation for owned services and supporting them in
+                production.
               </p>
-              <ul>
-                <li>
-                  Built APIs and backend services end to end, from schema design
-                  and business logic to deployment.
-                </li>
-                <li>
-                  Led backend implementation for owned services, defining
-                  service boundaries and maintaining stable interfaces for
-                  consuming teams.
-                </li>
-                <li>
-                  Provided production support, resolving defects and evolving
-                  APIs as product requirements changed.
-                </li>
-              </ul>
-              <div class="stack">
-                <span>Node.js</span><span>JavaScript</span><span>APIs</span
-                ><span>MongoDB</span>
+              <div class="tags small">
+                <span>Node.js</span><span>JavaScript</span><span>MongoDB</span><span>APIs</span>
               </div>
-            </div>
-          </article>
-          <article class="timeline-card">
-            <div class="timeline-rail"><span>05</span><i></i></div>
-            <div class="timeline-body">
-              <div class="job-meta">
-                <span>SOFTWARE DEVELOPER</span
-                ><small>ADDIS ABABA · ETHIOPIA</small>
+            </article>
+
+            <article class="job">
+              <div class="job-head">
+                <div>
+                  <h3>Yasmin Jemal Construction</h3>
+                  <p class="job-role">Software Developer</p>
+                </div>
+                <div class="job-when"><small>Addis Ababa · Ethiopia</small></div>
               </div>
-              <h3>Yasmin Jemal Construction</h3>
-              <p>
-                Developed and maintained internal business software supporting
-                the company's project management and operations.
+              <p class="job-summary">
+                Developed and maintained internal business software for project
+                management, record keeping, and operations.
               </p>
-              <ul>
-                <li>
-                  Translated operational processes into application features
-                  for record keeping and project workflows.
-                </li>
-                <li>
-                  Maintained and enhanced the system as business needs
-                  evolved.
-                </li>
-              </ul>
-            </div>
-          </article>
-          <div class="subheading education-heading">EDUCATION</div>
-          <div class="education-card">
-            <div class="edu-icon">⌘</div>
+            </article>
+          </div>
+
+          <div class="edu">
+            <div class="edu-icon">🎓</div>
             <div>
               <h3>B.Sc. Computer Science</h3>
-              <p>
-                HiLCoE School of Computer Science and Technology, Addis Ababa.
-                Coursework in software engineering, algorithms, data structures,
-                and core computer science, with applied projects in C# and
-                Java.
-              </p>
+              <p>HiLCoE School of Computer Science and Technology, Addis Ababa</p>
             </div>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <section class="panel skills-panel" id="skills">
-          <div class="section-kicker">03 <span>TECHNICAL TOOLKIT</span></div>
-          <div class="section-heading">
-            <h2>Skills & <em>expertise</em></h2>
-            <span class="heading-line"></span>
+      <!-- SKILLS -->
+      <section class="section" id="skills">
+        <div class="container">
+          <div class="section-head">
+            <span class="kicker">03 · Skills</span>
+            <h2>Skills &amp; <em>expertise.</em></h2>
           </div>
-          <div class="skill-group">
-            <div class="subheading">LLM & AGENTS</div>
-            <p>
-              Agentic workflows and multi-agent orchestration with tool calling,
-              structured outputs, evaluation, and guardrails for production use.
-            </p>
-            <div class="skill-meter">
-              <div>
-                <b>FRAMEWORKS</b
-                ><span>LangChain · LangGraph · Agent SDKs · MCP</span>
+          <div class="skills-grid">
+            <article class="skill ai wide">
+              <span class="skill-no">01</span>
+              <h3>LLM &amp; Agents</h3>
+              <p class="skill-key">LangChain · LangGraph · Agent SDKs · MCP</p>
+              <div class="tags">
+                <span>Agentic workflows</span><span>Multi-agent orchestration</span><span>Tool / function calling</span
+                ><span>Structured outputs (JSON Schema)</span><span>Prompt engineering</span
+                ><span>LLM evaluation &amp; regression testing</span><span>Adversarial testing</span
+                ><span>Guardrails</span><span>n8n</span>
               </div>
-              <strong>01</strong>
-            </div>
-            <div class="chips">
-              <span>Agentic workflows</span><span>Multi-agent orchestration</span><span>Tool / function calling</span><span>Structured outputs (JSON Schema)</span><span>Prompt engineering</span><span>LLM evaluation &amp; regression testing</span><span>Adversarial testing</span><span>Guardrails</span><span>n8n</span>
-            </div>
-          </div>
-          <div class="skill-group">
-            <div class="subheading">RAG & SEARCH</div>
-            <p>
-              Retrieval-augmented generation and knowledge-base design that keep
-              agent answers grounded in a business's own data.
-            </p>
-            <div class="skill-meter">
-              <div>
-                <b>RETRIEVAL</b
-                ><span>Embeddings · Semantic &amp; hybrid search · RAG</span>
+            </article>
+            <article class="skill ai wide">
+              <span class="skill-no">02</span>
+              <h3>Voice AI</h3>
+              <p class="skill-key">LiveKit Agents · Ultravox · Hume AI · Twilio</p>
+              <div class="tags">
+                <span>Deepgram (STT)</span><span>ElevenLabs</span><span>Fish Audio</span><span>Cartesia</span
+                ><span>PlayHT</span><span>Twilio Voice, SIP &amp; SMS</span
+                ><span>Transcription &amp; summarization</span><span>Noise cancellation</span>
               </div>
-              <strong>02</strong>
-            </div>
-            <div class="chips">
-              <span>Hugging Face Transformers</span><span>Transformers.js</span><span>Keyword + fuzzy + vector search</span><span>Knowledge-base design</span><span>Grounding &amp; citation checks</span><span>tiktoken</span>
-            </div>
-          </div>
-          <div class="skill-group">
-            <div class="subheading">VOICE AI</div>
-            <p>
-              Real-time voice agents on live phone calls, from speech recognition
-              and synthesis to telephony and post-call processing.
-            </p>
-            <div class="skill-meter">
-              <div>
-                <b>VOICE STACK</b
-                ><span>LiveKit Agents · Ultravox · Hume AI · Twilio</span>
+            </article>
+            <article class="skill ai">
+              <span class="skill-no">03</span>
+              <h3>RAG &amp; Search</h3>
+              <p class="skill-key">Embeddings · Semantic &amp; hybrid search</p>
+              <div class="tags">
+                <span>Hugging Face Transformers</span><span>Transformers.js</span
+                ><span>Keyword + fuzzy + vector search</span><span>Knowledge-base design</span
+                ><span>Grounding &amp; citation checks</span><span>tiktoken</span>
               </div>
-              <strong>03</strong>
-            </div>
-            <div class="chips">
-              <span>Deepgram (STT)</span><span>ElevenLabs</span><span>Fish Audio</span><span>Cartesia</span><span>PlayHT</span><span>Twilio Voice, SIP &amp; SMS</span><span>Transcription &amp; summarization</span><span>Noise cancellation</span>
-            </div>
-          </div>
-          <div class="skill-group">
-            <div class="subheading">VISION & DOCUMENTS</div>
-            <p>
-              Extracting structured data from scanned, handwritten, and digital
-              documents with vision-language and OCR models.
-            </p>
-            <div class="skill-meter">
-              <div>
-                <b>DOCUMENT AI</b
-                ><span>Vision-language OCR · TrOCR · PyTorch · FastAPI</span>
+            </article>
+            <article class="skill ai">
+              <span class="skill-no">04</span>
+              <h3>Vision &amp; Documents</h3>
+              <p class="skill-key">Vision-language OCR · TrOCR · PyTorch</p>
+              <div class="tags">
+                <span>Handwriting recognition</span><span>PDF / DOCX / image extraction</span
+                ><span>Structured JSON output</span><span>FastAPI</span>
               </div>
-              <strong>04</strong>
-            </div>
-            <div class="chips">
-              <span>Handwriting recognition</span><span>PDF / DOCX / image extraction</span><span>Structured JSON output</span>
-            </div>
-          </div>
-          <div class="skill-group">
-            <div class="subheading">BACKEND</div>
-            <p>
-              Multi-tenant SaaS and event-driven services that carry AI features
-              into production.
-            </p>
-            <div class="skill-meter">
-              <div>
-                <b>LANGUAGES</b
-                ><span>TypeScript · JavaScript · Python · PHP</span>
+            </article>
+            <article class="skill">
+              <span class="skill-no">05</span>
+              <h3>Backend Frameworks</h3>
+              <p class="skill-key">NestJS · Express.js · FastAPI · Laravel</p>
+              <div class="tags">
+                <span>NestJS Microservices (Redis, TCP)</span><span>WebSocket gateways</span
+                ><span>API gateways</span><span>REST APIs</span><span>ASP.NET</span>
               </div>
-              <strong>05</strong>
-            </div>
-            <div class="chips">
-              <span>Node.js</span><span>Multi-tenant SaaS</span><span>Event-driven microservices</span><span>RabbitMQ</span><span>BullMQ</span><span>Redis</span><span>WebSockets</span><span>Socket.IO</span><span>OAuth 2.0 (provider &amp; client)</span><span>JWT</span><span>Stripe billing</span>
-            </div>
-          </div>
-          <div class="skill-group">
-            <div class="subheading">BACKEND FRAMEWORKS</div>
-            <p>
-              Frameworks used to build APIs, microservices, real-time gateways,
-              and AI model services across production projects.
-            </p>
-            <div class="skill-meter">
-              <div>
-                <b>FRAMEWORKS</b
-                ><span>NestJS · Express.js · FastAPI · Laravel</span>
+            </article>
+            <article class="skill">
+              <span class="skill-no">06</span>
+              <h3>Backend</h3>
+              <p class="skill-key">TypeScript · JavaScript · Python · PHP</p>
+              <div class="tags">
+                <span>Node.js</span><span>Multi-tenant SaaS</span><span>Event-driven microservices</span
+                ><span>RabbitMQ</span><span>BullMQ</span><span>Redis</span><span>WebSockets</span
+                ><span>Socket.IO</span><span>OAuth 2.0 (provider &amp; client)</span><span>JWT</span
+                ><span>Stripe billing</span>
               </div>
-              <strong>06</strong>
-            </div>
-            <div class="chips">
-              <span>NestJS Microservices (Redis, TCP)</span><span>NestJS WebSocket gateways</span><span>API gateways</span><span>REST APIs</span><span>ASP.NET</span>
-            </div>
-          </div>
-          <div class="skill-group">
-            <div class="subheading">DATA</div>
-            <p>
-              Relational and document data modeling, query design, and data
-              migration.
-            </p>
-            <div class="skill-meter">
-              <div>
-                <b>DATA LAYER</b
-                ><span>PostgreSQL · MongoDB · MySQL · Redis</span>
+            </article>
+            <article class="skill wide">
+              <span class="skill-no">07</span>
+              <h3>Data</h3>
+              <p class="skill-key">PostgreSQL · MongoDB · MySQL · Redis</p>
+              <div class="tags">
+                <span>Prisma</span><span>TypeORM</span><span>Mongoose</span><span>Data migration</span>
               </div>
-              <strong>07</strong>
-            </div>
-            <div class="chips">
-              <span>Prisma</span><span>TypeORM</span><span>Mongoose</span><span>Data migration</span>
-            </div>
-          </div>
-          <div class="skill-group">
-            <div class="subheading">DEVOPS & QUALITY</div>
-            <p>
-              Containerized delivery, CI/CD, observability, and testing for
-              reliable production systems.
-            </p>
-            <div class="skill-meter">
-              <div>
-                <b>OPERATIONS</b
-                ><span>Docker · GitHub Actions · AWS · Linux</span>
+            </article>
+            <article class="skill wide">
+              <span class="skill-no">08</span>
+              <h3>DevOps &amp; Quality</h3>
+              <p class="skill-key">Docker · GitHub Actions · AWS · Linux</p>
+              <div class="tags">
+                <span>Nginx</span><span>PM2</span><span>Grafana Loki</span><span>Sentry</span
+                ><span>Jest</span><span>Swagger / OpenAPI</span>
               </div>
-              <strong>08</strong>
-            </div>
-            <div class="chips">
-              <span>Nginx</span><span>PM2</span><span>Grafana Loki</span><span>Sentry</span><span>Jest</span><span>Swagger / OpenAPI</span>
-            </div>
+            </article>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <section class="panel projects-panel" id="projects">
-          <div class="section-kicker">04 <span>SELECTED WORK</span></div>
-          <div class="section-heading">
-            <h2>Selected <em>projects</em></h2>
-            <span class="heading-line"></span>
+      <!-- PROJECTS -->
+      <section class="section alt" id="projects">
+        <div class="container">
+          <div class="section-head">
+            <span class="kicker">04 · Projects</span>
+            <h2>Selected <em>work.</em></h2>
+            <p class="section-sub">
+              Products I have built or contributed to. Each description reflects
+              my specific role and contributions.
+            </p>
           </div>
-          <p class="section-intro">
-            A selection of products I have built or contributed to. Each
-            description reflects my specific role and contributions.
-          </p>
           <div class="project-grid">
-            <article class="project-card featured wide">
-              <div class="project-top">
-                <span>01 / AI VOICE AGENTS</span
-                ><span class="project-symbol">◉</span>
-              </div>
+            <article class="project featured">
+              <div class="project-top"><span>AI Voice Agents</span><span class="project-symbol">◉</span></div>
               <h3>SEEB AI</h3>
               <p>
-                An AI workforce platform whose voice and messaging agents
-                answer calls, book appointments, and transfer callers to staff
-                for professional services firms. Built the voice AI layer across
+                An AI workforce platform whose voice and messaging agents answer
+                calls, book appointments, and transfer callers to staff for
+                professional services firms. Built the voice AI layer across
                 Ultravox, Hume AI, and LiveKit, the agents' tool-calling layer,
                 Twilio telephony with warm transfer, calendar integrations, and
                 usage-based billing.
               </p>
-              <div class="stack">
-                <span>NestJS</span><span>Ultravox</span><span>Hume AI</span
-                ><span>LiveKit</span><span>Twilio</span><span>LLM tools</span>
+              <div class="tags small">
+                <span>NestJS</span><span>Ultravox</span><span>Hume AI</span><span>LiveKit</span><span>Twilio</span><span>LLM tools</span>
               </div>
             </article>
-            <article class="project-card">
-              <div class="project-top">
-                <span>02 / TRAVEL SUPPLY PLATFORM</span
-                ><span class="project-symbol">▦</span>
-              </div>
+            <article class="project">
+              <div class="project-top"><span>Travel Supply Platform</span><span class="project-symbol">▦</span></div>
               <h3>Nobi</h3>
               <p>
-                A supply platform where tour operators and service providers
-                publish travel packages and airport protocol services, which
-                partner agencies such as Intraverse sell through API keys. As
-                the primary backend developer, built package and option
-                management, availability and pricing, bookings with
-                cancellation and reschedule quotes, vouchers, Paystack
-                payments, and supplier payouts.
+                Supply platform where tour operators publish travel packages and
+                airport protocol services that partner agencies such as
+                Intraverse sell through API keys. As primary backend developer,
+                built packages, availability and pricing, bookings with
+                cancellation and reschedule quotes, vouchers, Paystack payments,
+                and supplier payouts.
               </p>
-              <div class="stack">
-                <span>NestJS</span><span>MongoDB</span><span>Paystack</span
-                ><span>BullMQ</span><span>AWS S3</span>
-              </div>
+              <div class="tags small"><span>NestJS</span><span>MongoDB</span><span>Paystack</span><span>BullMQ</span><span>AWS S3</span></div>
             </article>
-            <article class="project-card">
-              <div class="project-top">
-                <span>03 / FINTECH · BNPL</span><span class="project-symbol">↗</span>
-              </div>
+            <article class="project">
+              <div class="project-top"><span>Fintech · BNPL</span><span class="project-symbol">↗</span></div>
               <h3>Odiopay</h3>
               <p>
-                A buy-now-pay-later platform that lets customers pay for
-                flights and products in instalments through partner agents.
-                As the primary backend developer, built credit assessment using
-                Mono open-banking data and Periculum transaction analysis,
-                orders and repayment plans, loan requests and settings, and
-                Paystack collections and disbursements.
+                Buy-now-pay-later for flights and products through partner
+                agents. As primary backend developer, built credit assessment
+                with Mono open-banking data and Periculum transaction analysis,
+                repayment plans, loans, and Paystack collections and
+                disbursements.
               </p>
-              <div class="stack">
-                <span>NestJS</span><span>MongoDB</span><span>Mono</span
-                ><span>Periculum</span><span>Paystack</span>
-              </div>
+              <div class="tags small"><span>NestJS</span><span>MongoDB</span><span>Mono</span><span>Periculum</span><span>Paystack</span></div>
             </article>
-            <article class="project-card">
-              <div class="project-top">
-                <span>04 / TRAVEL MARKETPLACE</span
-                ><span class="project-symbol">▧</span>
-              </div>
-              <h3>BTM Marketplace</h3>
-              <p>
-                A travel marketplace for tours, hotels, flights, events,
-                activities, and places. As the primary backend developer, built
-                multi-role authentication with email MFA for admins, agents,
-                customers, and API partners, plus package inventory, bookings,
-                Paystack payments, wallets, vouchers, markups, and admin
-                reporting.
-              </p>
-              <div class="stack">
-                <span>Node.js</span><span>Express</span><span>MongoDB</span
-                ><span>Paystack</span><span>SendGrid</span>
-              </div>
-            </article>
-            <article class="project-card">
-              <div class="project-top">
-                <span>05 / TRAVEL TECH</span
-                ><span class="project-symbol">◇</span>
-              </div>
-              <h3>Intraverse</h3>
-              <p>
-                A travel management platform for booking flights, hotels, and
-                tours. Built Miles Points, the rewards service for travel
-                agents (missions, badges, leaderboards, and redeemable miles
-                cash), and contributed to the notification service sending
-                booking, invoicing, and subscription messages by email, SMS
-                (Termii), and WhatsApp.
-              </p>
-              <div class="stack">
-                <span>Node.js</span><span>Express</span><span>TypeScript</span
-                ><span>WhatsApp</span><span>Termii</span>
-              </div>
-            </article>
-            <article class="project-card">
-              <div class="project-top">
-                <span>06 / ENGAGEMENT SAAS</span
-                ><span class="project-symbol">◈</span>
-              </div>
+            <article class="project">
+              <div class="project-top"><span>Engagement SaaS</span><span class="project-symbol">◈</span></div>
               <h3>Intraverse Engage</h3>
               <p>
-                A multi-tenant customer engagement platform for travel
-                businesses. Built the automation engine for trip reminders,
-                post-travel follow-ups, and birthday greetings, consent and
-                suppression tracking, a wallet billing ledger with Paystack and
-                Stripe top-ups and reconciliation, row-level tenant isolation,
-                and a job queue with a transactional outbox.
+                Multi-tenant customer engagement platform for travel businesses:
+                trip-reminder and follow-up automation, consent tracking, a
+                wallet billing ledger with Paystack and Stripe top-ups and
+                reconciliation, row-level tenant isolation, and a transactional
+                outbox job queue.
               </p>
-              <div class="stack">
-                <span>NestJS</span><span>PostgreSQL</span><span>Prisma</span
-                ><span>pg-boss</span><span>Stripe</span>
-              </div>
+              <div class="tags small"><span>NestJS</span><span>PostgreSQL</span><span>Prisma</span><span>pg-boss</span><span>Stripe</span></div>
             </article>
-            <article class="project-card">
-              <div class="project-top">
-                <span>07 / FOOD SERVICE</span
-                ><span class="project-symbol">▤</span>
-              </div>
+            <article class="project">
+              <div class="project-top"><span>Travel Tech</span><span class="project-symbol">◇</span></div>
+              <h3>Intraverse</h3>
+              <p>
+                Travel management platform for flights, hotels, and tours.
+                Built Miles Points, the agent rewards service (missions, badges,
+                leaderboards, redeemable miles cash), and contributed to email,
+                SMS, and WhatsApp notifications.
+              </p>
+              <div class="tags small"><span>Node.js</span><span>Express</span><span>TypeScript</span><span>WhatsApp</span><span>Termii</span></div>
+            </article>
+            <article class="project">
+              <div class="project-top"><span>Travel Marketplace</span><span class="project-symbol">▧</span></div>
+              <h3>BTM Marketplace</h3>
+              <p>
+                Travel marketplace for tours, hotels, flights, and events. As
+                primary backend developer, built multi-role auth with email MFA,
+                package inventory, bookings, Paystack payments, wallets,
+                vouchers, markups, and admin reporting.
+              </p>
+              <div class="tags small"><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Paystack</span><span>SendGrid</span></div>
+            </article>
+            <article class="project">
+              <div class="project-top"><span>Food Service</span><span class="project-symbol">▤</span></div>
               <h3>MealTicket</h3>
               <p>
-                A meal ordering and service management platform. Developed
+                Meal ordering and service management platform. Developed
                 backend services for menu management, order processing, and
                 real-time order status tracking.
               </p>
-              <div class="stack">
-                <span>Backend APIs</span><span>MongoDB</span>
-              </div>
+              <div class="tags small"><span>Backend APIs</span><span>MongoDB</span></div>
             </article>
           </div>
-        </section>
+        </div>
+      </section>
 
-        <section class="panel contact-panel" id="contact">
-          <div class="section-kicker">05 <span>LET'S CONNECT</span></div>
-          <div class="contact-content">
-            <div>
-              <div class="section-heading">
-                <h2>Let's build something <em>together.</em></h2>
-              </div>
-              <p>
-                I'm open to backend and AI engineering roles and collaborations
-                on challenging products. Feel free to ask a question or leave a
-                message, and I'll get back to you.
-              </p>
-            </div>
-            <div class="chatbot" id="chatbot">
-              <div class="chat-head">
-                <span class="status-dot"></span> ASK OR LEAVE A MESSAGE
-                <span class="chat-head-tag">BOT</span>
-              </div>
-              <div
-                class="chat-log"
-                id="chat-log"
-                role="log"
-                aria-live="polite"
-              ></div>
-              <div class="chat-suggestions" id="chat-suggestions"></div>
-              <form class="chat-form" id="chat-form" autocomplete="off">
-                <label class="sr-only" for="chat-input">Your question</label>
-                <input
-                  id="chat-input"
-                  type="text"
-                  maxlength="200"
-                  placeholder="Ask about experience, skills, or availability…"
-                />
-                <button type="submit" aria-label="Send">↗</button>
-              </form>
-              <p class="chat-note">Conversations in this chat are shared with Sammy.</p>
-            </div>
+      <!-- CONTACT -->
+      <section class="section" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-copy">
+            <span class="kicker">05 · Contact</span>
+            <h2>Let's build something <em>together.</em></h2>
+            <p>
+              I'm open to backend and AI engineering roles and collaborations on
+              challenging products. Ask the assistant a question or leave a
+              message, and I'll get back to you.
+            </p>
+            <ul class="contact-points">
+              <li><span>⌖</span> Addis Ababa, Ethiopia · UTC+3</li>
+              <li><span>◉</span> Remote-friendly, worldwide</li>
+            </ul>
           </div>
-          <div class="contact-foot">
-            <span>ADDIS ABABA, ETHIOPIA</span
-            ><span
-              >© <span id="year"></span> SAMMY
-              ABDULRAHMAN · ALL RIGHTS RESERVED</span
-            >
+          <div class="chatbot" id="chatbot">
+            <div class="chat-head">
+              <span class="status-dot"></span> Ask or leave a message
+              <span class="chat-head-tag">BOT</span>
+            </div>
+            <div class="chat-log" id="chat-log" role="log" aria-live="polite"></div>
+            <div class="chat-suggestions" id="chat-suggestions"></div>
+            <form class="chat-form" id="chat-form" autocomplete="off">
+              <label class="sr-only" for="chat-input">Your question</label>
+              <input id="chat-input" type="text" maxlength="200" placeholder="Ask about experience, skills, or availability…" />
+              <button type="submit" aria-label="Send">↗</button>
+            </form>
+            <p class="chat-note">Conversations in this chat are shared with Sammy.</p>
           </div>
-        </section>
-      </div>
+        </div>
+      </section>
     </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span>© <span id="year"></span> Sammy Abdulrahman. All rights reserved.</span>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+
     <script src="script.js"></script>
     <script src="chatbot.js"></script>
   </body>
